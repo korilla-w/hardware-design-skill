@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">4–20 mA · ADS1115</title>
+  <desc id="desc">Ideal DC example at 20 mA. R1 converts the input to 2.480 V. R2 and C1 filter the input to AIN0. The expected code is 19840 at 125 microvolts per count. Only the signal path is shown.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.1" fill="#8edccd" opacity="0.13"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" rx="16" fill="#0a2330"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+  <g stroke-width="4" fill="none">
+    <path d="M174 94H430M534 94H874M312 94V130M676 94V163" stroke="#60ebc6"/>
+    <path d="M174 246H874M312 212V246M676 181V246" stroke="#9ab9c5"/>
+    <g stroke="#e1eef7" fill="#0a2330">
+      <rect x="430" y="78" width="104" height="32"/>
+      <rect x="296" y="130" width="32" height="82"/>
+      <path d="M637 163H715M637 181H715"/>
+    </g>
+    <rect x="874" y="33" width="284" height="254" rx="12" fill="#103848" stroke="#4b8292" stroke-width="2"/>
+  </g>
+  <path d="M218 82l25 12-25 12z" fill="#60ebc6"/>
+  <g fill="#60ebc6">
+    <circle cx="312" cy="94" r="7"/><circle cx="676" cy="94" r="7"/>
+    <circle cx="874" cy="94" r="7"/>
+  </g>
+  <g fill="#9ab9c5">
+    <circle cx="312" cy="246" r="7"/><circle cx="676" cy="246" r="7"/>
+    <circle cx="874" cy="246" r="7"/>
+  </g>
+  <rect x="156" y="76" width="36" height="36" rx="4" fill="#60ebc6"/>
+  <circle cx="174" cy="246" r="18" fill="#9ab9c5"/>
+  <g font-family="Consolas, 'Liberation Mono', monospace" font-size="24" fill="#e1eef7">
+    <g text-anchor="end">
+      <text x="136" y="102">I_IN</text><text x="136" y="254">RETURN</text>
+      <text x="256" y="56" fill="#60ebc6" font-weight="bold">20 mA</text>
+      <text x="854" y="83" fill="#a8ced6">4</text><text x="854" y="235" fill="#a8ced6">3</text>
+    </g>
+    <g text-anchor="middle">
+      <text x="174" y="179" font-weight="bold">J1</text>
+      <text x="174" y="102" fill="#0a2330" font-weight="bold">1</text>
+      <text x="174" y="254" fill="#0a2330" font-weight="bold">2</text>
+      <text x="482" y="55">R2  330 Ω</text>
+      <text x="676" y="56" fill="#60ebc6" font-size="28" font-weight="bold">2.480 V</text>
+      <text x="1016" y="69" font-size="26" font-weight="bold">U1 · ADS1115</text>
+      <text x="1016" y="168" font-size="44" font-weight="bold" fill="#ffc572">19840</text>
+      <text x="1016" y="200" font-size="21" fill="#ffc572">125 µV/LSB</text>
+    </g>
+    <text x="350" y="164">R1</text><text x="350" y="197" fill="#60ebc6" font-weight="bold">124 Ω</text>
+    <text x="736" y="164">C1</text><text x="736" y="197">470 nF</text>
+    <text x="894" y="105" fill="#60ebc6">AIN0</text>
+    <text x="894" y="254" fill="#b7d1dc">GND</text>
+  </g>
+</svg>
