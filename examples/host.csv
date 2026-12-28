@@ -1,0 +1,5 @@
+ref,pin,net
+J1,1,VIO
+J1,2,TX
+J1,3,RX
+J1,4,GND

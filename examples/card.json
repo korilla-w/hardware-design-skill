@@ -1,0 +1,13 @@
+{
+  "kind": "edge",
+  "ref": "P1",
+  "fits": {
+    "thickness": {"actual_mm": [1.50, 1.70], "allowed_mm": [1.45, 1.75], "source": "虚构插片图 E1 与卡座图 S1"},
+    "insertion": {"actual_mm": [4.9, 5.1], "allowed_mm": [4.8, 5.3], "source": "虚构装配剖面 S2 与接触区图 E2"}
+  },
+  "rails": ["VDD_IO", "GND"],
+  "escapes": {
+    "1": {"net": "GND", "route": "via", "evidence": "示例 P1.1 尾端至 V1，L2 地层"},
+    "4": {"net": "VDD_IO", "route": "copper", "evidence": "示例 P1.4 经 L1 至供电主干"}
+  }
+}

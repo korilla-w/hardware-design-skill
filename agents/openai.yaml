@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hardware Design Skill · AI 硬件设计与 PCB 审查"
+  short_description: "整理硬件资料，计算电路参数，复核原理图、PCB 布线与板间连接"
+  default_prompt: "使用 $hw 处理这批硬件资料，自动分类并核对板卡和版本，按我的目标继续设计或检查，保留原文件。"

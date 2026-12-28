@@ -1,0 +1,5 @@
+ref,pin,net
+P1,1,GND
+P1,2,UART_TX
+P1,3,UART_RX
+P1,4,VDD_IO

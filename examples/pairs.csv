@@ -1,0 +1,5 @@
+pin_a,net_a,pin_b,net_b
+1,VIO,4,VDD_IO
+2,TX,3,UART_RX
+3,RX,2,UART_TX
+4,GND,1,GND

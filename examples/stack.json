@@ -1,0 +1,16 @@
+{
+  "kind": "stack",
+  "ref": "J1",
+  "fits": {
+    "spacing": {"actual_mm": [9.8, 10.2], "allowed_mm": [9.7, 10.3], "source": "虚构螺柱图 A 与座高图 B"},
+    "engagement": {"actual_mm": [2.6, 3.1], "allowed_mm": [2.5, 3.2], "source": "虚构露针和限位尺寸链 C"}
+  },
+  "gaps": [
+    {"name": "示例相向器件", "space_min_mm": 9.8, "a_max_mm": 5.2, "b_max_mm": 3.4, "reserve_mm": 0.2, "required_mm": 0.8, "source": "虚构装配图 D 区域 1"}
+  ],
+  "rails": ["VIO", "GND"],
+  "escapes": {
+    "1": {"net": "VIO", "route": "copper", "evidence": "示例 J1.1 到 L1 供电主干"},
+    "4": {"net": "GND", "route": "via", "evidence": "示例 J1.4 到 V3，L2 地层"}
+  }
+}
